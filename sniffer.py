@@ -39,9 +39,9 @@ def process_packet(packet):
 
             print(f"[{time}] TCP {src_ip}:{src_port} -> {dst_ip}:{dst_port}")
 
-            #  SUSPICIOUS DETECTION (THIS IS THE IMPORTANT PART)
+            
             if dst_port in suspicious_ports:
-                print("⚠️ ALERT: Suspicious port activity detected!")
+                print(" ALERT: Suspicious port activity detected!")
 
         elif packet.haslayer(UDP):
             src_port = packet[UDP].sport
